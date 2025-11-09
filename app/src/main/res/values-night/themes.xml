@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyCalculator" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#161616</item> <!-- background color of the top bar -->
+        <item name="colorOnPrimary">#FFFFFF</item> <!-- color of the title text -->
+        <item name="android:statusBarColor">#161616</item> <!-- color of the phone’s status bar -->
+        <item name="android:navigationBarColor">#161616</item>
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>

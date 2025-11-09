@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="if(buttonText.equals(&quot;AC&quot;)){      //clear all&#xA;            input.setText(&quot;&quot;);&#xA;            output.setText(0);&#xA;            return;&#xA;        }" />
+    <item
+        android:id="@+id/standard"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/calc_standard" />
+    <item
+        android:id="@+id/scientifique"
+        android:title="Scientifique" />
+    <item android:title="History"
+           android:id="@+id/history" />
+</menu>

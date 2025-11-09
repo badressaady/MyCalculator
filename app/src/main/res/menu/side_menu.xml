@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home" />
+    <item android:title="Calculator" />
+    <item android:title="Profile" >
+        <menu>
+            <item android:title="Login"
+                   android:id="@+id/login" >
+            </item>
+            <item
+                android:title="Profile"></item>
+            <item
+                android:title="logout"></item>
+        </menu>
+    </item>
+    <item android:title="communicate">
+        <menu>
+            <item android:title="share" ></item>
+            <item android:title="Rate us"></item>
+        </menu>
+    </item>
+
+</menu>

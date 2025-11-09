@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyCalculator</string>
+    <string name="Ac">AC\n</string>
+    <string name="calc_standard">Standard</string>
+    <string name="scientifique">Scientifique</string>
+    <string name="open">Open navigation menu</string>
+    <string name="close">Close navigation menu</string>
+</resources>
